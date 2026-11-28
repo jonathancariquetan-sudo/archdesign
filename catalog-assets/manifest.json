@@ -1,0 +1,4002 @@
+{
+  "sourceBlob": "d9022a79cf40ca506808495fc8358e549411c498",
+  "records": [
+    {
+      "id": "c01-a-rectangular-lots",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Rectangular lots",
+      "image": null
+    },
+    {
+      "id": "c01-a-square-lots",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Square lots",
+      "image": null
+    },
+    {
+      "id": "c01-a-irregular-lots",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Irregular lots",
+      "image": null
+    },
+    {
+      "id": "c01-a-corner-lots",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Corner lots",
+      "image": null
+    },
+    {
+      "id": "c01-a-sloping-lots",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Sloping lots",
+      "image": null
+    },
+    {
+      "id": "c01-a-elevated-properties",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Elevated properties",
+      "image": null
+    },
+    {
+      "id": "c01-a-waterfront-properties",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Waterfront properties",
+      "image": null
+    },
+    {
+      "id": "c01-a-agricultural-properties",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Agricultural properties",
+      "image": null
+    },
+    {
+      "id": "c01-a-commercial-properties",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Commercial properties",
+      "image": null
+    },
+    {
+      "id": "c01-a-residential-subdivisions",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Residential subdivisions",
+      "image": null
+    },
+    {
+      "id": "c01-a-mountain-properties",
+      "division": "01",
+      "category": "Land and Property Types",
+      "name": "Mountain properties",
+      "image": null
+    },
+    {
+      "id": "c01-b-clearing-and-grubbing",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Clearing and grubbing",
+      "image": null
+    },
+    {
+      "id": "c01-b-excavation",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Excavation",
+      "image": null
+    },
+    {
+      "id": "c01-b-earth-filling",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Earth filling",
+      "image": null
+    },
+    {
+      "id": "c01-b-soil-compaction",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Soil compaction",
+      "image": null
+    },
+    {
+      "id": "c01-b-cut-and-fill-systems",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Cut-and-fill systems",
+      "image": null
+    },
+    {
+      "id": "c01-b-slope-protection",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Slope protection",
+      "image": null
+    },
+    {
+      "id": "c01-b-retaining-walls",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Retaining walls",
+      "image": null
+    },
+    {
+      "id": "c01-b-site-drainage",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Site drainage",
+      "image": null
+    },
+    {
+      "id": "c01-b-erosion-protection",
+      "division": "01",
+      "category": "Site Preparation",
+      "name": "Erosion protection",
+      "image": null
+    },
+    {
+      "id": "c01-c-boundary-walls",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Boundary walls",
+      "image": null
+    },
+    {
+      "id": "c01-c-fences",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Fences",
+      "image": null
+    },
+    {
+      "id": "c01-c-gates",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Gates",
+      "image": null
+    },
+    {
+      "id": "c01-c-driveways",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Driveways",
+      "image": null
+    },
+    {
+      "id": "c01-c-walkways",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Walkways",
+      "image": null
+    },
+    {
+      "id": "c01-c-parking-areas",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Parking areas",
+      "image": null
+    },
+    {
+      "id": "c01-c-carports",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Carports",
+      "image": null
+    },
+    {
+      "id": "c01-c-guardhouses",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Guardhouses",
+      "image": null
+    },
+    {
+      "id": "c01-c-outdoor-storage",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Outdoor storage",
+      "image": null
+    },
+    {
+      "id": "c01-c-service-areas",
+      "division": "01",
+      "category": "Site Structures",
+      "name": "Service areas",
+      "image": null
+    },
+    {
+      "id": "c01-d-trees",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Trees",
+      "image": null
+    },
+    {
+      "id": "c01-d-shrubs",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Shrubs",
+      "image": null
+    },
+    {
+      "id": "c01-d-grass",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Grass",
+      "image": null
+    },
+    {
+      "id": "c01-d-ground-covers",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Ground covers",
+      "image": null
+    },
+    {
+      "id": "c01-d-garden-beds",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Garden beds",
+      "image": null
+    },
+    {
+      "id": "c01-d-decorative-rocks",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Decorative rocks",
+      "image": null
+    },
+    {
+      "id": "c01-d-water-features",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Water features",
+      "image": null
+    },
+    {
+      "id": "c01-d-garden-lighting",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Garden lighting",
+      "image": null
+    },
+    {
+      "id": "c01-d-pergolas",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Pergolas",
+      "image": null
+    },
+    {
+      "id": "c01-d-gazebos",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Gazebos",
+      "image": null
+    },
+    {
+      "id": "c01-d-outdoor-seating",
+      "division": "01",
+      "category": "Landscape Components",
+      "name": "Outdoor seating",
+      "image": null
+    },
+    {
+      "id": "c02-a-isolated-footings",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Isolated footings",
+      "image": null
+    },
+    {
+      "id": "c02-a-combined-footings",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Combined footings",
+      "image": null
+    },
+    {
+      "id": "c02-a-strip-footings",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Strip footings",
+      "image": null
+    },
+    {
+      "id": "c02-a-continuous-footings",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Continuous footings",
+      "image": null
+    },
+    {
+      "id": "c02-a-raft-foundations",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Raft foundations",
+      "image": null
+    },
+    {
+      "id": "c02-a-mat-foundations",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Mat foundations",
+      "image": null
+    },
+    {
+      "id": "c02-a-pile-foundations",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Pile foundations",
+      "image": null
+    },
+    {
+      "id": "c02-a-micropiles",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Micropiles",
+      "image": null
+    },
+    {
+      "id": "c02-a-pile-caps",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Pile caps",
+      "image": null
+    },
+    {
+      "id": "c02-a-grade-beams",
+      "division": "02",
+      "category": "Foundation Types",
+      "name": "Grade beams",
+      "image": null
+    },
+    {
+      "id": "c02-b-reinforced-concrete",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Reinforced concrete",
+      "image": null
+    },
+    {
+      "id": "c02-b-structural-concrete",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Structural concrete",
+      "image": null
+    },
+    {
+      "id": "c02-b-reinforcing-steel",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Reinforcing steel",
+      "image": null
+    },
+    {
+      "id": "c02-b-gravel-bedding",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Gravel bedding",
+      "image": null
+    },
+    {
+      "id": "c02-b-sand-bedding",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Sand bedding",
+      "image": null
+    },
+    {
+      "id": "c02-b-waterproofing-membranes",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Waterproofing membranes",
+      "image": null
+    },
+    {
+      "id": "c02-b-foundation-insulation",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Foundation insulation",
+      "image": null
+    },
+    {
+      "id": "c02-b-concrete-admixtures",
+      "division": "02",
+      "category": "Foundation Materials",
+      "name": "Concrete admixtures",
+      "image": null
+    },
+    {
+      "id": "c02-c-pedestals",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Pedestals",
+      "image": null
+    },
+    {
+      "id": "c02-c-foundation-walls",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Foundation walls",
+      "image": null
+    },
+    {
+      "id": "c02-c-basement-walls",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Basement walls",
+      "image": null
+    },
+    {
+      "id": "c02-c-retaining-structures",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Retaining structures",
+      "image": null
+    },
+    {
+      "id": "c02-c-ground-beams",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Ground beams",
+      "image": null
+    },
+    {
+      "id": "c02-c-ground-slabs",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Ground slabs",
+      "image": null
+    },
+    {
+      "id": "c02-c-damp-proof-courses",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Damp-proof courses",
+      "image": null
+    },
+    {
+      "id": "c02-c-termite-protection-systems",
+      "division": "02",
+      "category": "Substructure Components",
+      "name": "Termite protection systems",
+      "image": null
+    },
+    {
+      "id": "c03-a-reinforced-concrete-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "Reinforced concrete columns",
+      "image": null
+    },
+    {
+      "id": "c03-a-square-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "Square columns",
+      "image": null
+    },
+    {
+      "id": "c03-a-rectangular-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "Rectangular columns",
+      "image": null
+    },
+    {
+      "id": "c03-a-circular-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "Circular columns",
+      "image": null
+    },
+    {
+      "id": "c03-a-steel-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "Steel columns",
+      "image": null
+    },
+    {
+      "id": "c03-a-h-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "H-columns",
+      "image": null
+    },
+    {
+      "id": "c03-a-i-sections",
+      "division": "03",
+      "category": "Columns",
+      "name": "I-sections",
+      "image": null
+    },
+    {
+      "id": "c03-a-box-sections",
+      "division": "03",
+      "category": "Columns",
+      "name": "Box sections",
+      "image": null
+    },
+    {
+      "id": "c03-a-composite-columns",
+      "division": "03",
+      "category": "Columns",
+      "name": "Composite columns",
+      "image": null
+    },
+    {
+      "id": "c03-b-reinforced-concrete-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "Reinforced concrete beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-steel-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "Steel beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-i-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "I-beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-h-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "H-beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-box-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "Box beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-transfer-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "Transfer beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-lintels",
+      "division": "03",
+      "category": "Beams",
+      "name": "Lintels",
+      "image": null
+    },
+    {
+      "id": "c03-b-ring-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "Ring beams",
+      "image": null
+    },
+    {
+      "id": "c03-b-tie-beams",
+      "division": "03",
+      "category": "Beams",
+      "name": "Tie beams",
+      "image": null
+    },
+    {
+      "id": "c03-c-solid-concrete-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Solid concrete slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-suspended-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Suspended slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-one-way-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "One-way slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-two-way-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Two-way slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-flat-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Flat slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-ribbed-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Ribbed slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-waffle-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Waffle slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-composite-metal-deck-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Composite metal deck slabs",
+      "image": null
+    },
+    {
+      "id": "c03-c-precast-slabs",
+      "division": "03",
+      "category": "Slabs",
+      "name": "Precast slabs",
+      "image": null
+    },
+    {
+      "id": "c03-d-base-plates",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Base plates",
+      "image": null
+    },
+    {
+      "id": "c03-d-anchor-bolts",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Anchor bolts",
+      "image": null
+    },
+    {
+      "id": "c03-d-steel-brackets",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Steel brackets",
+      "image": null
+    },
+    {
+      "id": "c03-d-bolted-connections",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Bolted connections",
+      "image": null
+    },
+    {
+      "id": "c03-d-welded-connections",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Welded connections",
+      "image": null
+    },
+    {
+      "id": "c03-d-beam-column-connections",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Beam-column connections",
+      "image": null
+    },
+    {
+      "id": "c03-d-structural-connectors",
+      "division": "03",
+      "category": "Structural Connections",
+      "name": "Structural connectors",
+      "image": null
+    },
+    {
+      "id": "c03-e-deformed-reinforcing-bars",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Deformed reinforcing bars",
+      "image": null
+    },
+    {
+      "id": "c03-e-plain-bars",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Plain bars",
+      "image": null
+    },
+    {
+      "id": "c03-e-welded-wire-mesh",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Welded wire mesh",
+      "image": null
+    },
+    {
+      "id": "c03-e-stirrups",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Stirrups",
+      "image": null
+    },
+    {
+      "id": "c03-e-ties",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Ties",
+      "image": null
+    },
+    {
+      "id": "c03-e-couplers",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Couplers",
+      "image": null
+    },
+    {
+      "id": "c03-e-structural-reinforcement-accessories",
+      "division": "03",
+      "category": "Reinforcement",
+      "name": "Structural reinforcement accessories",
+      "image": null
+    },
+    {
+      "id": "c04-a-concrete-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Concrete walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-reinforced-concrete-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Reinforced concrete walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-chb-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "CHB walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-solid-concrete-block-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Solid concrete block walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-hollow-concrete-block-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Hollow concrete block walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-brick-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Brick walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-aac-block-walls",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "AAC block walls",
+      "image": null
+    },
+    {
+      "id": "c04-a-lightweight-partitions",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Lightweight partitions",
+      "image": null
+    },
+    {
+      "id": "c04-a-gypsum-board-partitions",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Gypsum board partitions",
+      "image": null
+    },
+    {
+      "id": "c04-a-cement-board-partitions",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Cement board partitions",
+      "image": null
+    },
+    {
+      "id": "c04-a-glass-partitions",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Glass partitions",
+      "image": null
+    },
+    {
+      "id": "c04-a-movable-partitions",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Movable partitions",
+      "image": null
+    },
+    {
+      "id": "c04-a-curtain-wall-systems",
+      "division": "04",
+      "category": "Wall Systems",
+      "name": "Curtain wall systems",
+      "image": null
+    },
+    {
+      "id": "c04-b-cement-plaster",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Cement plaster",
+      "image": null
+    },
+    {
+      "id": "c04-b-smooth-plaster",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Smooth plaster",
+      "image": null
+    },
+    {
+      "id": "c04-b-textured-plaster",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Textured plaster",
+      "image": null
+    },
+    {
+      "id": "c04-b-painted-walls",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Painted walls",
+      "image": null
+    },
+    {
+      "id": "c04-b-ceramic-wall-tiles",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Ceramic wall tiles",
+      "image": null
+    },
+    {
+      "id": "c04-b-porcelain-wall-tiles",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Porcelain wall tiles",
+      "image": null
+    },
+    {
+      "id": "c04-b-natural-stone-cladding",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Natural stone cladding",
+      "image": null
+    },
+    {
+      "id": "c04-b-brick-cladding",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Brick cladding",
+      "image": null
+    },
+    {
+      "id": "c04-b-wood-cladding",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Wood cladding",
+      "image": null
+    },
+    {
+      "id": "c04-b-wpc-panels",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "WPC panels",
+      "image": null
+    },
+    {
+      "id": "c04-b-aluminum-cladding",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Aluminum cladding",
+      "image": null
+    },
+    {
+      "id": "c04-b-decorative-panels",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Decorative panels",
+      "image": null
+    },
+    {
+      "id": "c04-b-wallpaper",
+      "division": "04",
+      "category": "Wall Finishes",
+      "name": "Wallpaper",
+      "image": null
+    },
+    {
+      "id": "c05-a-main-entrance-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Main entrance doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-bedroom-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Bedroom doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-bathroom-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Bathroom doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-sliding-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Sliding doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-double-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Double doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-folding-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Folding doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-french-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "French doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-pocket-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Pocket doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-pivot-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Pivot doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-glass-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Glass doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-aluminum-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Aluminum doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-upvc-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "UPVC doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-steel-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Steel doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-fire-rated-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Fire-rated doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-garage-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Garage doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-commercial-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Commercial doors",
+      "image": null
+    },
+    {
+      "id": "c05-a-industrial-doors",
+      "division": "05",
+      "category": "Door Types",
+      "name": "Industrial doors",
+      "image": null
+    },
+    {
+      "id": "c05-b-door-frames",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Door frames",
+      "image": null
+    },
+    {
+      "id": "c05-b-hinges",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Hinges",
+      "image": null
+    },
+    {
+      "id": "c05-b-handles",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Handles",
+      "image": null
+    },
+    {
+      "id": "c05-b-locks",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Locks",
+      "image": null
+    },
+    {
+      "id": "c05-b-deadbolts",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Deadbolts",
+      "image": null
+    },
+    {
+      "id": "c05-b-door-closers",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Door closers",
+      "image": null
+    },
+    {
+      "id": "c05-b-door-stoppers",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Door stoppers",
+      "image": null
+    },
+    {
+      "id": "c05-b-sliding-tracks",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Sliding tracks",
+      "image": null
+    },
+    {
+      "id": "c05-b-thresholds",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Thresholds",
+      "image": null
+    },
+    {
+      "id": "c05-b-weather-seals",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Weather seals",
+      "image": null
+    },
+    {
+      "id": "c05-b-access-control-locks",
+      "division": "05",
+      "category": "Door Accessories",
+      "name": "Access control locks",
+      "image": null
+    },
+    {
+      "id": "c06-a-sliding-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Sliding windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-casement-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Casement windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-awning-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Awning windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-fixed-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Fixed windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-picture-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Picture windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-bay-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Bay windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-bow-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Bow windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-corner-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Corner windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-louver-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Louver windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-tilt-and-turn-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Tilt-and-turn windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-double-hung-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Double-hung windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-clerestory-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Clerestory windows",
+      "image": null
+    },
+    {
+      "id": "c06-a-skylights",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Skylights",
+      "image": null
+    },
+    {
+      "id": "c06-a-roof-windows",
+      "division": "06",
+      "category": "Window Types",
+      "name": "Roof windows",
+      "image": null
+    },
+    {
+      "id": "c06-b-aluminum-frames",
+      "division": "06",
+      "category": "Window Materials",
+      "name": "Aluminum frames",
+      "image": null
+    },
+    {
+      "id": "c06-b-upvc-frames",
+      "division": "06",
+      "category": "Window Materials",
+      "name": "UPVC frames",
+      "image": null
+    },
+    {
+      "id": "c06-b-timber-frames",
+      "division": "06",
+      "category": "Window Materials",
+      "name": "Timber frames",
+      "image": null
+    },
+    {
+      "id": "c06-b-steel-frames",
+      "division": "06",
+      "category": "Window Materials",
+      "name": "Steel frames",
+      "image": null
+    },
+    {
+      "id": "c06-b-fiberglass-frames",
+      "division": "06",
+      "category": "Window Materials",
+      "name": "Fiberglass frames",
+      "image": null
+    },
+    {
+      "id": "c06-c-clear-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Clear glass",
+      "image": null
+    },
+    {
+      "id": "c06-c-tinted-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Tinted glass",
+      "image": null
+    },
+    {
+      "id": "c06-c-tempered-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Tempered glass",
+      "image": null
+    },
+    {
+      "id": "c06-c-laminated-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Laminated glass",
+      "image": null
+    },
+    {
+      "id": "c06-c-double-glazing",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Double glazing",
+      "image": null
+    },
+    {
+      "id": "c06-c-insulated-glazing",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Insulated glazing",
+      "image": null
+    },
+    {
+      "id": "c06-c-reflective-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Reflective glass",
+      "image": null
+    },
+    {
+      "id": "c06-c-low-e-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Low-E glass",
+      "image": null
+    },
+    {
+      "id": "c06-c-frosted-glass",
+      "division": "06",
+      "category": "Glass Types",
+      "name": "Frosted glass",
+      "image": null
+    },
+    {
+      "id": "c06-d-window-screens",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Window screens",
+      "image": null
+    },
+    {
+      "id": "c06-d-blinds",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Blinds",
+      "image": null
+    },
+    {
+      "id": "c06-d-shutters",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Shutters",
+      "image": null
+    },
+    {
+      "id": "c06-d-window-handles",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Window handles",
+      "image": null
+    },
+    {
+      "id": "c06-d-locks",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Locks",
+      "image": null
+    },
+    {
+      "id": "c06-d-weather-seals",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Weather seals",
+      "image": null
+    },
+    {
+      "id": "c06-d-window-hardware",
+      "division": "06",
+      "category": "Accessories",
+      "name": "Window hardware",
+      "image": null
+    },
+    {
+      "id": "c07-a-straight-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Straight stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-l-shaped-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "L-shaped stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-u-shaped-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "U-shaped stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-spiral-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Spiral stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-circular-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Circular stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-curved-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Curved stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-floating-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Floating stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-cantilevered-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Cantilevered stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-split-level-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Split-level stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-external-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "External stairs",
+      "image": null
+    },
+    {
+      "id": "c07-a-fire-escape-stairs",
+      "division": "07",
+      "category": "Staircase Designs",
+      "name": "Fire escape stairs",
+      "image": null
+    },
+    {
+      "id": "c07-b-reinforced-concrete",
+      "division": "07",
+      "category": "Stair Materials",
+      "name": "Reinforced concrete",
+      "image": null
+    },
+    {
+      "id": "c07-b-structural-steel",
+      "division": "07",
+      "category": "Stair Materials",
+      "name": "Structural steel",
+      "image": null
+    },
+    {
+      "id": "c07-b-timber",
+      "division": "07",
+      "category": "Stair Materials",
+      "name": "Timber",
+      "image": null
+    },
+    {
+      "id": "c07-b-glass",
+      "division": "07",
+      "category": "Stair Materials",
+      "name": "Glass",
+      "image": null
+    },
+    {
+      "id": "c07-b-stone",
+      "division": "07",
+      "category": "Stair Materials",
+      "name": "Stone",
+      "image": null
+    },
+    {
+      "id": "c07-b-composite-materials",
+      "division": "07",
+      "category": "Stair Materials",
+      "name": "Composite materials",
+      "image": null
+    },
+    {
+      "id": "c07-c-handrails",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Handrails",
+      "image": null
+    },
+    {
+      "id": "c07-c-balustrades",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Balustrades",
+      "image": null
+    },
+    {
+      "id": "c07-c-glass-railings",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Glass railings",
+      "image": null
+    },
+    {
+      "id": "c07-c-steel-railings",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Steel railings",
+      "image": null
+    },
+    {
+      "id": "c07-c-timber-railings",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Timber railings",
+      "image": null
+    },
+    {
+      "id": "c07-c-stair-nosings",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Stair nosings",
+      "image": null
+    },
+    {
+      "id": "c07-c-treads",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Treads",
+      "image": null
+    },
+    {
+      "id": "c07-c-risers",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Risers",
+      "image": null
+    },
+    {
+      "id": "c07-c-landings",
+      "division": "07",
+      "category": "Stair Accessories",
+      "name": "Landings",
+      "image": null
+    },
+    {
+      "id": "c07-d-accessibility-ramps",
+      "division": "07",
+      "category": "Accessibility and Vertical Transport",
+      "name": "Accessibility ramps",
+      "image": null
+    },
+    {
+      "id": "c07-d-passenger-elevators",
+      "division": "07",
+      "category": "Accessibility and Vertical Transport",
+      "name": "Passenger elevators",
+      "image": null
+    },
+    {
+      "id": "c07-d-service-elevators",
+      "division": "07",
+      "category": "Accessibility and Vertical Transport",
+      "name": "Service elevators",
+      "image": null
+    },
+    {
+      "id": "c07-d-platform-lifts",
+      "division": "07",
+      "category": "Accessibility and Vertical Transport",
+      "name": "Platform lifts",
+      "image": null
+    },
+    {
+      "id": "c07-d-wheelchair-lifts",
+      "division": "07",
+      "category": "Accessibility and Vertical Transport",
+      "name": "Wheelchair lifts",
+      "image": null
+    },
+    {
+      "id": "c07-d-escalators-where-applicable",
+      "division": "07",
+      "category": "Accessibility and Vertical Transport",
+      "name": "Escalators where applicable",
+      "image": null
+    },
+    {
+      "id": "c08-a-gable-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Gable roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-hip-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Hip roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-hip-and-valley-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Hip-and-valley roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-flat-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Flat roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-shed-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Shed roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-butterfly-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Butterfly roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-mansard-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Mansard roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-gambrel-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Gambrel roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-monitor-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Monitor roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-combination-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Combination roofs",
+      "image": null
+    },
+    {
+      "id": "c08-a-modern-architectural-roofs",
+      "division": "08",
+      "category": "Roof Designs",
+      "name": "Modern architectural roofs",
+      "image": null
+    },
+    {
+      "id": "c08-b-timber-trusses",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Timber trusses",
+      "image": null
+    },
+    {
+      "id": "c08-b-steel-trusses",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Steel trusses",
+      "image": null
+    },
+    {
+      "id": "c08-b-reinforced-concrete-roof-structures",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Reinforced concrete roof structures",
+      "image": null
+    },
+    {
+      "id": "c08-b-purlins",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Purlins",
+      "image": null
+    },
+    {
+      "id": "c08-b-rafters",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Rafters",
+      "image": null
+    },
+    {
+      "id": "c08-b-ridge-beams",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Ridge beams",
+      "image": null
+    },
+    {
+      "id": "c08-b-roof-battens",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Roof battens",
+      "image": null
+    },
+    {
+      "id": "c08-b-roof-framing-systems",
+      "division": "08",
+      "category": "Roof Structures",
+      "name": "Roof framing systems",
+      "image": null
+    },
+    {
+      "id": "c08-c-long-span-metal-roofing",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Long-span metal roofing",
+      "image": null
+    },
+    {
+      "id": "c08-c-pre-painted-metal-roofing",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Pre-painted metal roofing",
+      "image": null
+    },
+    {
+      "id": "c08-c-standing-seam-roofing",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Standing seam roofing",
+      "image": null
+    },
+    {
+      "id": "c08-c-concrete-roof-tiles",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Concrete roof tiles",
+      "image": null
+    },
+    {
+      "id": "c08-c-clay-roof-tiles",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Clay roof tiles",
+      "image": null
+    },
+    {
+      "id": "c08-c-asphalt-shingles",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Asphalt shingles",
+      "image": null
+    },
+    {
+      "id": "c08-c-metal-shingles",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Metal shingles",
+      "image": null
+    },
+    {
+      "id": "c08-c-polycarbonate-sheets",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Polycarbonate sheets",
+      "image": null
+    },
+    {
+      "id": "c08-c-fiber-cement-roofing",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Fiber cement roofing",
+      "image": null
+    },
+    {
+      "id": "c08-c-other-authorized-roofing-products",
+      "division": "08",
+      "category": "Roofing Materials",
+      "name": "Other authorized roofing products",
+      "image": null
+    },
+    {
+      "id": "c08-d-ridge-caps",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Ridge caps",
+      "image": null
+    },
+    {
+      "id": "c08-d-flashings",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Flashings",
+      "image": null
+    },
+    {
+      "id": "c08-d-gutters",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Gutters",
+      "image": null
+    },
+    {
+      "id": "c08-d-downspouts",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Downspouts",
+      "image": null
+    },
+    {
+      "id": "c08-d-roof-vents",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Roof vents",
+      "image": null
+    },
+    {
+      "id": "c08-d-skylights",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Skylights",
+      "image": null
+    },
+    {
+      "id": "c08-d-roof-insulation",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Roof insulation",
+      "image": null
+    },
+    {
+      "id": "c08-d-waterproofing-membranes",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Waterproofing membranes",
+      "image": null
+    },
+    {
+      "id": "c08-d-fascia-boards",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Fascia boards",
+      "image": null
+    },
+    {
+      "id": "c08-d-soffits",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Soffits",
+      "image": null
+    },
+    {
+      "id": "c08-d-roof-access-hatches",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Roof access hatches",
+      "image": null
+    },
+    {
+      "id": "c08-d-solar-roof-accessories",
+      "division": "08",
+      "category": "Roof Accessories",
+      "name": "Solar roof accessories",
+      "image": null
+    },
+    {
+      "id": "c08-e-roof-pitch",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Roof pitch",
+      "image": null
+    },
+    {
+      "id": "c08-e-eaves",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Eaves",
+      "image": null
+    },
+    {
+      "id": "c08-e-overhangs",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Overhangs",
+      "image": null
+    },
+    {
+      "id": "c08-e-ridge-height",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Ridge height",
+      "image": null
+    },
+    {
+      "id": "c08-e-valley-configuration",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Valley configuration",
+      "image": null
+    },
+    {
+      "id": "c08-e-material",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Material",
+      "image": null
+    },
+    {
+      "id": "c08-e-color",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Color",
+      "image": null
+    },
+    {
+      "id": "c08-e-drainage-arrangement",
+      "division": "08",
+      "category": "Roof Customization",
+      "name": "Drainage arrangement",
+      "image": null
+    },
+    {
+      "id": "c09-a-gypsum-board-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Gypsum board ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-pvc-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "PVC ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-wpc-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "WPC ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-fiber-cement-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Fiber cement ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-suspended-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Suspended ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-acoustic-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Acoustic ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-exposed-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Exposed ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-coffered-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Coffered ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-tray-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Tray ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-decorative-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Decorative ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-a-metal-ceilings",
+      "division": "09",
+      "category": "Ceiling Systems",
+      "name": "Metal ceilings",
+      "image": null
+    },
+    {
+      "id": "c09-b-ceiling-framing",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Ceiling framing",
+      "image": null
+    },
+    {
+      "id": "c09-b-suspension-systems",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Suspension systems",
+      "image": null
+    },
+    {
+      "id": "c09-b-access-panels",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Access panels",
+      "image": null
+    },
+    {
+      "id": "c09-b-cornices",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Cornices",
+      "image": null
+    },
+    {
+      "id": "c09-b-cove-lighting",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Cove lighting",
+      "image": null
+    },
+    {
+      "id": "c09-b-ceiling-vents",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Ceiling vents",
+      "image": null
+    },
+    {
+      "id": "c09-b-inspection-hatches",
+      "division": "09",
+      "category": "Ceiling Accessories",
+      "name": "Inspection hatches",
+      "image": null
+    },
+    {
+      "id": "c09-c-paint",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Paint",
+      "image": null
+    },
+    {
+      "id": "c09-c-decorative-plaster",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Decorative plaster",
+      "image": null
+    },
+    {
+      "id": "c09-c-textured-finishes",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Textured finishes",
+      "image": null
+    },
+    {
+      "id": "c09-c-wood-panels",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Wood panels",
+      "image": null
+    },
+    {
+      "id": "c09-c-wpc-panels",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "WPC panels",
+      "image": null
+    },
+    {
+      "id": "c09-c-wallpaper",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Wallpaper",
+      "image": null
+    },
+    {
+      "id": "c09-c-decorative-stone",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Decorative stone",
+      "image": null
+    },
+    {
+      "id": "c09-c-acoustic-panels",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Acoustic panels",
+      "image": null
+    },
+    {
+      "id": "c09-c-feature-walls",
+      "division": "09",
+      "category": "Interior Finishes",
+      "name": "Feature walls",
+      "image": null
+    },
+    {
+      "id": "c10-a-ceramic-tiles",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Ceramic tiles",
+      "image": null
+    },
+    {
+      "id": "c10-a-porcelain-tiles",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Porcelain tiles",
+      "image": null
+    },
+    {
+      "id": "c10-a-marble",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Marble",
+      "image": null
+    },
+    {
+      "id": "c10-a-granite",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Granite",
+      "image": null
+    },
+    {
+      "id": "c10-a-natural-stone",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Natural stone",
+      "image": null
+    },
+    {
+      "id": "c10-a-engineered-stone",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Engineered stone",
+      "image": null
+    },
+    {
+      "id": "c10-a-hardwood",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Hardwood",
+      "image": null
+    },
+    {
+      "id": "c10-a-engineered-wood",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Engineered wood",
+      "image": null
+    },
+    {
+      "id": "c10-a-laminate",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Laminate",
+      "image": null
+    },
+    {
+      "id": "c10-a-vinyl",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Vinyl",
+      "image": null
+    },
+    {
+      "id": "c10-a-spc-flooring",
+      "division": "10",
+      "category": "Flooring",
+      "name": "SPC flooring",
+      "image": null
+    },
+    {
+      "id": "c10-a-carpet",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Carpet",
+      "image": null
+    },
+    {
+      "id": "c10-a-polished-concrete",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Polished concrete",
+      "image": null
+    },
+    {
+      "id": "c10-a-epoxy-flooring",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Epoxy flooring",
+      "image": null
+    },
+    {
+      "id": "c10-a-terrazzo",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Terrazzo",
+      "image": null
+    },
+    {
+      "id": "c10-a-outdoor-pavers",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Outdoor pavers",
+      "image": null
+    },
+    {
+      "id": "c10-a-anti-slip-tiles",
+      "division": "10",
+      "category": "Flooring",
+      "name": "Anti-slip tiles",
+      "image": null
+    },
+    {
+      "id": "c10-b-skirting",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Skirting",
+      "image": null
+    },
+    {
+      "id": "c10-b-floor-trims",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Floor trims",
+      "image": null
+    },
+    {
+      "id": "c10-b-transition-strips",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Transition strips",
+      "image": null
+    },
+    {
+      "id": "c10-b-tile-adhesives",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Tile adhesives",
+      "image": null
+    },
+    {
+      "id": "c10-b-grout",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Grout",
+      "image": null
+    },
+    {
+      "id": "c10-b-underlays",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Underlays",
+      "image": null
+    },
+    {
+      "id": "c10-b-waterproofing",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Waterproofing",
+      "image": null
+    },
+    {
+      "id": "c10-b-expansion-joints",
+      "division": "10",
+      "category": "Flooring Accessories",
+      "name": "Expansion joints",
+      "image": null
+    },
+    {
+      "id": "c11-a-single-wall-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "Single-wall kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-a-galley-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "Galley kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-a-l-shaped-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "L-shaped kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-a-u-shaped-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "U-shaped kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-a-island-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "Island kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-a-peninsula-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "Peninsula kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-a-commercial-kitchen",
+      "division": "11",
+      "category": "Kitchen Layouts",
+      "name": "Commercial kitchen",
+      "image": null
+    },
+    {
+      "id": "c11-b-base-cabinets",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Base cabinets",
+      "image": null
+    },
+    {
+      "id": "c11-b-wall-cabinets",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Wall cabinets",
+      "image": null
+    },
+    {
+      "id": "c11-b-tall-cabinets",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Tall cabinets",
+      "image": null
+    },
+    {
+      "id": "c11-b-corner-cabinets",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Corner cabinets",
+      "image": null
+    },
+    {
+      "id": "c11-b-pantry-cabinets",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Pantry cabinets",
+      "image": null
+    },
+    {
+      "id": "c11-b-drawer-units",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Drawer units",
+      "image": null
+    },
+    {
+      "id": "c11-b-pull-out-units",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Pull-out units",
+      "image": null
+    },
+    {
+      "id": "c11-b-open-shelves",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Open shelves",
+      "image": null
+    },
+    {
+      "id": "c11-b-kitchen-islands",
+      "division": "11",
+      "category": "Cabinets",
+      "name": "Kitchen islands",
+      "image": null
+    },
+    {
+      "id": "c11-c-granite",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Granite",
+      "image": null
+    },
+    {
+      "id": "c11-c-quartz",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Quartz",
+      "image": null
+    },
+    {
+      "id": "c11-c-marble",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Marble",
+      "image": null
+    },
+    {
+      "id": "c11-c-solid-surface",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Solid surface",
+      "image": null
+    },
+    {
+      "id": "c11-c-stainless-steel",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Stainless steel",
+      "image": null
+    },
+    {
+      "id": "c11-c-concrete",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Concrete",
+      "image": null
+    },
+    {
+      "id": "c11-c-engineered-stone",
+      "division": "11",
+      "category": "Countertops",
+      "name": "Engineered stone",
+      "image": null
+    },
+    {
+      "id": "c11-d-kitchen-sinks",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Kitchen sinks",
+      "image": null
+    },
+    {
+      "id": "c11-d-faucets",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Faucets",
+      "image": null
+    },
+    {
+      "id": "c11-d-range-hoods",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Range hoods",
+      "image": null
+    },
+    {
+      "id": "c11-d-cooktops",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Cooktops",
+      "image": null
+    },
+    {
+      "id": "c11-d-ovens",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Ovens",
+      "image": null
+    },
+    {
+      "id": "c11-d-refrigerators",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Refrigerators",
+      "image": null
+    },
+    {
+      "id": "c11-d-dishwashers",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Dishwashers",
+      "image": null
+    },
+    {
+      "id": "c11-d-microwave-ovens",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Microwave ovens",
+      "image": null
+    },
+    {
+      "id": "c11-d-built-in-appliances",
+      "division": "11",
+      "category": "Fixtures and Appliances",
+      "name": "Built-in appliances",
+      "image": null
+    },
+    {
+      "id": "c12-a-water-closets",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Water closets",
+      "image": null
+    },
+    {
+      "id": "c12-a-wall-hung-toilets",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Wall-hung toilets",
+      "image": null
+    },
+    {
+      "id": "c12-a-washbasins",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Washbasins",
+      "image": null
+    },
+    {
+      "id": "c12-a-pedestal-basins",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Pedestal basins",
+      "image": null
+    },
+    {
+      "id": "c12-a-countertop-basins",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Countertop basins",
+      "image": null
+    },
+    {
+      "id": "c12-a-bathroom-vanities",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Bathroom vanities",
+      "image": null
+    },
+    {
+      "id": "c12-a-bathtubs",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Bathtubs",
+      "image": null
+    },
+    {
+      "id": "c12-a-showers",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Showers",
+      "image": null
+    },
+    {
+      "id": "c12-a-shower-enclosures",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Shower enclosures",
+      "image": null
+    },
+    {
+      "id": "c12-a-urinals",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Urinals",
+      "image": null
+    },
+    {
+      "id": "c12-a-bidets",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Bidets",
+      "image": null
+    },
+    {
+      "id": "c12-a-floor-drains",
+      "division": "12",
+      "category": "Fixtures",
+      "name": "Floor drains",
+      "image": null
+    },
+    {
+      "id": "c12-b-faucets",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Faucets",
+      "image": null
+    },
+    {
+      "id": "c12-b-shower-heads",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Shower heads",
+      "image": null
+    },
+    {
+      "id": "c12-b-shower-mixers",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Shower mixers",
+      "image": null
+    },
+    {
+      "id": "c12-b-mirrors",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Mirrors",
+      "image": null
+    },
+    {
+      "id": "c12-b-cabinets",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Cabinets",
+      "image": null
+    },
+    {
+      "id": "c12-b-towel-racks",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Towel racks",
+      "image": null
+    },
+    {
+      "id": "c12-b-soap-dispensers",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Soap dispensers",
+      "image": null
+    },
+    {
+      "id": "c12-b-toilet-paper-holders",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Toilet paper holders",
+      "image": null
+    },
+    {
+      "id": "c12-b-grab-bars",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Grab bars",
+      "image": null
+    },
+    {
+      "id": "c12-b-bathroom-shelves",
+      "division": "12",
+      "category": "Accessories",
+      "name": "Bathroom shelves",
+      "image": null
+    },
+    {
+      "id": "c12-c-wall-tiles",
+      "division": "12",
+      "category": "Bathroom Finishes",
+      "name": "Wall tiles",
+      "image": null
+    },
+    {
+      "id": "c12-c-floor-tiles",
+      "division": "12",
+      "category": "Bathroom Finishes",
+      "name": "Floor tiles",
+      "image": null
+    },
+    {
+      "id": "c12-c-waterproofing-systems",
+      "division": "12",
+      "category": "Bathroom Finishes",
+      "name": "Waterproofing systems",
+      "image": null
+    },
+    {
+      "id": "c12-c-shower-glass",
+      "division": "12",
+      "category": "Bathroom Finishes",
+      "name": "Shower glass",
+      "image": null
+    },
+    {
+      "id": "c12-c-countertops",
+      "division": "12",
+      "category": "Bathroom Finishes",
+      "name": "Countertops",
+      "image": null
+    },
+    {
+      "id": "c12-c-ceiling-systems",
+      "division": "12",
+      "category": "Bathroom Finishes",
+      "name": "Ceiling systems",
+      "image": null
+    },
+    {
+      "id": "c13-a-led-downlights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "LED downlights",
+      "image": null
+    },
+    {
+      "id": "c13-a-recessed-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Recessed lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-surface-mounted-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Surface-mounted lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-pendant-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Pendant lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-chandeliers",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Chandeliers",
+      "image": null
+    },
+    {
+      "id": "c13-a-wall-sconces",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Wall sconces",
+      "image": null
+    },
+    {
+      "id": "c13-a-track-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Track lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-strip-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Strip lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-outdoor-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Outdoor lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-garden-lights",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Garden lights",
+      "image": null
+    },
+    {
+      "id": "c13-a-emergency-lighting",
+      "division": "13",
+      "category": "Lighting",
+      "name": "Emergency lighting",
+      "image": null
+    },
+    {
+      "id": "c13-b-switches",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Switches",
+      "image": null
+    },
+    {
+      "id": "c13-b-power-outlets",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Power outlets",
+      "image": null
+    },
+    {
+      "id": "c13-b-weatherproof-outlets",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Weatherproof outlets",
+      "image": null
+    },
+    {
+      "id": "c13-b-distribution-boards",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Distribution boards",
+      "image": null
+    },
+    {
+      "id": "c13-b-circuit-breakers",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Circuit breakers",
+      "image": null
+    },
+    {
+      "id": "c13-b-wiring",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Wiring",
+      "image": null
+    },
+    {
+      "id": "c13-b-conduits",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Conduits",
+      "image": null
+    },
+    {
+      "id": "c13-b-junction-boxes",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Junction boxes",
+      "image": null
+    },
+    {
+      "id": "c13-b-cable-trays",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Cable trays",
+      "image": null
+    },
+    {
+      "id": "c13-b-grounding-systems",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Grounding systems",
+      "image": null
+    },
+    {
+      "id": "c13-b-surge-protection",
+      "division": "13",
+      "category": "Electrical Components",
+      "name": "Surge protection",
+      "image": null
+    },
+    {
+      "id": "c13-c-smart-switches",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Smart switches",
+      "image": null
+    },
+    {
+      "id": "c13-c-smart-outlets",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Smart outlets",
+      "image": null
+    },
+    {
+      "id": "c13-c-motion-sensors",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Motion sensors",
+      "image": null
+    },
+    {
+      "id": "c13-c-occupancy-sensors",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Occupancy sensors",
+      "image": null
+    },
+    {
+      "id": "c13-c-lighting-controllers",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Lighting controllers",
+      "image": null
+    },
+    {
+      "id": "c13-c-dimmers",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Dimmers",
+      "image": null
+    },
+    {
+      "id": "c13-c-energy-monitoring",
+      "division": "13",
+      "category": "Smart Electrical Systems",
+      "name": "Energy monitoring",
+      "image": null
+    },
+    {
+      "id": "c14-a-ppr-pipes",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "PPR pipes",
+      "image": null
+    },
+    {
+      "id": "c14-a-pvc-pipes",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "PVC pipes",
+      "image": null
+    },
+    {
+      "id": "c14-a-cpvc-pipes",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "CPVC pipes",
+      "image": null
+    },
+    {
+      "id": "c14-a-hdpe-pipes",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "HDPE pipes",
+      "image": null
+    },
+    {
+      "id": "c14-a-copper-pipes",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Copper pipes",
+      "image": null
+    },
+    {
+      "id": "c14-a-water-tanks",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Water tanks",
+      "image": null
+    },
+    {
+      "id": "c14-a-pressure-tanks",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Pressure tanks",
+      "image": null
+    },
+    {
+      "id": "c14-a-water-pumps",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Water pumps",
+      "image": null
+    },
+    {
+      "id": "c14-a-booster-pumps",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Booster pumps",
+      "image": null
+    },
+    {
+      "id": "c14-a-water-heaters",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Water heaters",
+      "image": null
+    },
+    {
+      "id": "c14-a-water-filters",
+      "division": "14",
+      "category": "Water Supply",
+      "name": "Water filters",
+      "image": null
+    },
+    {
+      "id": "c14-b-elbows",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Elbows",
+      "image": null
+    },
+    {
+      "id": "c14-b-tees",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Tees",
+      "image": null
+    },
+    {
+      "id": "c14-b-reducers",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Reducers",
+      "image": null
+    },
+    {
+      "id": "c14-b-couplings",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Couplings",
+      "image": null
+    },
+    {
+      "id": "c14-b-valves",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Valves",
+      "image": null
+    },
+    {
+      "id": "c14-b-unions",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Unions",
+      "image": null
+    },
+    {
+      "id": "c14-b-pipe-supports",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Pipe supports",
+      "image": null
+    },
+    {
+      "id": "c14-b-pipe-insulation",
+      "division": "14",
+      "category": "Pipe Accessories",
+      "name": "Pipe insulation",
+      "image": null
+    },
+    {
+      "id": "c14-c-soil-pipes",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Soil pipes",
+      "image": null
+    },
+    {
+      "id": "c14-c-waste-pipes",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Waste pipes",
+      "image": null
+    },
+    {
+      "id": "c14-c-vent-pipes",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Vent pipes",
+      "image": null
+    },
+    {
+      "id": "c14-c-floor-drains",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Floor drains",
+      "image": null
+    },
+    {
+      "id": "c14-c-cleanouts",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Cleanouts",
+      "image": null
+    },
+    {
+      "id": "c14-c-inspection-chambers",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Inspection chambers",
+      "image": null
+    },
+    {
+      "id": "c14-c-manholes",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Manholes",
+      "image": null
+    },
+    {
+      "id": "c14-c-septic-tanks",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Septic tanks",
+      "image": null
+    },
+    {
+      "id": "c14-c-sewage-treatment-systems",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Sewage treatment systems",
+      "image": null
+    },
+    {
+      "id": "c14-c-rainwater-drainage",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Rainwater drainage",
+      "image": null
+    },
+    {
+      "id": "c14-c-stormwater-systems",
+      "division": "14",
+      "category": "Drainage and Sanitary",
+      "name": "Stormwater systems",
+      "image": null
+    },
+    {
+      "id": "c15-a-wall-mounted-split-units",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "Wall-mounted split units",
+      "image": null
+    },
+    {
+      "id": "c15-a-ceiling-cassette-units",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "Ceiling cassette units",
+      "image": null
+    },
+    {
+      "id": "c15-a-concealed-ducted-units",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "Concealed ducted units",
+      "image": null
+    },
+    {
+      "id": "c15-a-floor-standing-units",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "Floor-standing units",
+      "image": null
+    },
+    {
+      "id": "c15-a-multi-split-systems",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "Multi-split systems",
+      "image": null
+    },
+    {
+      "id": "c15-a-vrf-vrv-systems",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "VRF/VRV systems",
+      "image": null
+    },
+    {
+      "id": "c15-a-central-air-conditioning-systems",
+      "division": "15",
+      "category": "Air Conditioning",
+      "name": "Central air-conditioning systems",
+      "image": null
+    },
+    {
+      "id": "c15-b-exhaust-fans",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Exhaust fans",
+      "image": null
+    },
+    {
+      "id": "c15-b-supply-fans",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Supply fans",
+      "image": null
+    },
+    {
+      "id": "c15-b-fresh-air-systems",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Fresh-air systems",
+      "image": null
+    },
+    {
+      "id": "c15-b-duct-systems",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Duct systems",
+      "image": null
+    },
+    {
+      "id": "c15-b-air-grilles",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Air grilles",
+      "image": null
+    },
+    {
+      "id": "c15-b-diffusers",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Diffusers",
+      "image": null
+    },
+    {
+      "id": "c15-b-louvers",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Louvers",
+      "image": null
+    },
+    {
+      "id": "c15-b-ventilation-controls",
+      "division": "15",
+      "category": "Ventilation",
+      "name": "Ventilation controls",
+      "image": null
+    },
+    {
+      "id": "c15-c-refrigerant-piping",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Refrigerant piping",
+      "image": null
+    },
+    {
+      "id": "c15-c-condensate-drains",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Condensate drains",
+      "image": null
+    },
+    {
+      "id": "c15-c-duct-insulation",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Duct insulation",
+      "image": null
+    },
+    {
+      "id": "c15-c-dampers",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Dampers",
+      "image": null
+    },
+    {
+      "id": "c15-c-filters",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Filters",
+      "image": null
+    },
+    {
+      "id": "c15-c-thermostats",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Thermostats",
+      "image": null
+    },
+    {
+      "id": "c15-c-controls",
+      "division": "15",
+      "category": "Mechanical Accessories",
+      "name": "Controls",
+      "image": null
+    },
+    {
+      "id": "c16-a-fire-extinguishers",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Fire extinguishers",
+      "image": null
+    },
+    {
+      "id": "c16-a-fire-hose-cabinets",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Fire hose cabinets",
+      "image": null
+    },
+    {
+      "id": "c16-a-fire-hydrants",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Fire hydrants",
+      "image": null
+    },
+    {
+      "id": "c16-a-sprinkler-heads",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Sprinkler heads",
+      "image": null
+    },
+    {
+      "id": "c16-a-sprinkler-piping",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Sprinkler piping",
+      "image": null
+    },
+    {
+      "id": "c16-a-fire-pumps",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Fire pumps",
+      "image": null
+    },
+    {
+      "id": "c16-a-fire-water-tanks",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Fire water tanks",
+      "image": null
+    },
+    {
+      "id": "c16-a-fire-alarm-panels",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Fire alarm panels",
+      "image": null
+    },
+    {
+      "id": "c16-a-smoke-detectors",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Smoke detectors",
+      "image": null
+    },
+    {
+      "id": "c16-a-heat-detectors",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Heat detectors",
+      "image": null
+    },
+    {
+      "id": "c16-a-manual-call-points",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Manual call points",
+      "image": null
+    },
+    {
+      "id": "c16-a-audible-alarms",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Audible alarms",
+      "image": null
+    },
+    {
+      "id": "c16-a-visual-alarms",
+      "division": "16",
+      "category": "Fire Protection",
+      "name": "Visual alarms",
+      "image": null
+    },
+    {
+      "id": "c16-b-emergency-lighting",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Emergency lighting",
+      "image": null
+    },
+    {
+      "id": "c16-b-exit-signs",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Exit signs",
+      "image": null
+    },
+    {
+      "id": "c16-b-evacuation-signage",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Evacuation signage",
+      "image": null
+    },
+    {
+      "id": "c16-b-emergency-doors",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Emergency doors",
+      "image": null
+    },
+    {
+      "id": "c16-b-fire-rated-doors",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Fire-rated doors",
+      "image": null
+    },
+    {
+      "id": "c16-b-fire-rated-partitions",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Fire-rated partitions",
+      "image": null
+    },
+    {
+      "id": "c16-b-smoke-control-systems",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Smoke control systems",
+      "image": null
+    },
+    {
+      "id": "c16-b-emergency-power-systems",
+      "division": "16",
+      "category": "Emergency Systems",
+      "name": "Emergency power systems",
+      "image": null
+    },
+    {
+      "id": "c17-a-sofas",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Sofas",
+      "image": null
+    },
+    {
+      "id": "c17-a-armchairs",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Armchairs",
+      "image": null
+    },
+    {
+      "id": "c17-a-coffee-tables",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Coffee tables",
+      "image": null
+    },
+    {
+      "id": "c17-a-tv-cabinets",
+      "division": "17",
+      "category": "Living Room",
+      "name": "TV cabinets",
+      "image": null
+    },
+    {
+      "id": "c17-a-shelves",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Shelves",
+      "image": null
+    },
+    {
+      "id": "c17-a-side-tables",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Side tables",
+      "image": null
+    },
+    {
+      "id": "c17-a-rugs",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Rugs",
+      "image": null
+    },
+    {
+      "id": "c17-a-curtains",
+      "division": "17",
+      "category": "Living Room",
+      "name": "Curtains",
+      "image": null
+    },
+    {
+      "id": "c17-b-beds",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Beds",
+      "image": null
+    },
+    {
+      "id": "c17-b-bed-frames",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Bed frames",
+      "image": null
+    },
+    {
+      "id": "c17-b-mattresses",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Mattresses",
+      "image": null
+    },
+    {
+      "id": "c17-b-wardrobes",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Wardrobes",
+      "image": null
+    },
+    {
+      "id": "c17-b-dressers",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Dressers",
+      "image": null
+    },
+    {
+      "id": "c17-b-bedside-tables",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Bedside tables",
+      "image": null
+    },
+    {
+      "id": "c17-b-desks",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Desks",
+      "image": null
+    },
+    {
+      "id": "c17-b-storage-cabinets",
+      "division": "17",
+      "category": "Bedrooms",
+      "name": "Storage cabinets",
+      "image": null
+    },
+    {
+      "id": "c17-c-dining-tables",
+      "division": "17",
+      "category": "Dining Areas",
+      "name": "Dining tables",
+      "image": null
+    },
+    {
+      "id": "c17-c-dining-chairs",
+      "division": "17",
+      "category": "Dining Areas",
+      "name": "Dining chairs",
+      "image": null
+    },
+    {
+      "id": "c17-c-bar-stools",
+      "division": "17",
+      "category": "Dining Areas",
+      "name": "Bar stools",
+      "image": null
+    },
+    {
+      "id": "c17-c-buffets",
+      "division": "17",
+      "category": "Dining Areas",
+      "name": "Buffets",
+      "image": null
+    },
+    {
+      "id": "c17-c-display-cabinets",
+      "division": "17",
+      "category": "Dining Areas",
+      "name": "Display cabinets",
+      "image": null
+    },
+    {
+      "id": "c17-d-desks",
+      "division": "17",
+      "category": "Office Furniture",
+      "name": "Desks",
+      "image": null
+    },
+    {
+      "id": "c17-d-office-chairs",
+      "division": "17",
+      "category": "Office Furniture",
+      "name": "Office chairs",
+      "image": null
+    },
+    {
+      "id": "c17-d-meeting-tables",
+      "division": "17",
+      "category": "Office Furniture",
+      "name": "Meeting tables",
+      "image": null
+    },
+    {
+      "id": "c17-d-storage-systems",
+      "division": "17",
+      "category": "Office Furniture",
+      "name": "Storage systems",
+      "image": null
+    },
+    {
+      "id": "c17-d-reception-counters",
+      "division": "17",
+      "category": "Office Furniture",
+      "name": "Reception counters",
+      "image": null
+    },
+    {
+      "id": "c17-e-mirrors",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Mirrors",
+      "image": null
+    },
+    {
+      "id": "c17-e-paintings",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Paintings",
+      "image": null
+    },
+    {
+      "id": "c17-e-wall-art",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Wall art",
+      "image": null
+    },
+    {
+      "id": "c17-e-decorative-panels",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Decorative panels",
+      "image": null
+    },
+    {
+      "id": "c17-e-indoor-plants",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Indoor plants",
+      "image": null
+    },
+    {
+      "id": "c17-e-lighting-decorations",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Lighting decorations",
+      "image": null
+    },
+    {
+      "id": "c17-e-accessories",
+      "division": "17",
+      "category": "Decoration",
+      "name": "Accessories",
+      "image": null
+    },
+    {
+      "id": "c18-a-balconies",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Balconies",
+      "image": null
+    },
+    {
+      "id": "c18-a-terraces",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Terraces",
+      "image": null
+    },
+    {
+      "id": "c18-a-decks",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Decks",
+      "image": null
+    },
+    {
+      "id": "c18-a-pergolas",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Pergolas",
+      "image": null
+    },
+    {
+      "id": "c18-a-gazebos",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Gazebos",
+      "image": null
+    },
+    {
+      "id": "c18-a-canopies",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Canopies",
+      "image": null
+    },
+    {
+      "id": "c18-a-sunshades",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Sunshades",
+      "image": null
+    },
+    {
+      "id": "c18-a-awnings",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Awnings",
+      "image": null
+    },
+    {
+      "id": "c18-a-screens",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Screens",
+      "image": null
+    },
+    {
+      "id": "c18-a-exterior-cladding",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Exterior cladding",
+      "image": null
+    },
+    {
+      "id": "c18-a-architectural-fins",
+      "division": "18",
+      "category": "Exterior Architecture",
+      "name": "Architectural fins",
+      "image": null
+    },
+    {
+      "id": "c18-b-swimming-pools",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Swimming pools",
+      "image": null
+    },
+    {
+      "id": "c18-b-pool-tiles",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Pool tiles",
+      "image": null
+    },
+    {
+      "id": "c18-b-pool-liners",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Pool liners",
+      "image": null
+    },
+    {
+      "id": "c18-b-pool-pumps",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Pool pumps",
+      "image": null
+    },
+    {
+      "id": "c18-b-pool-filters",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Pool filters",
+      "image": null
+    },
+    {
+      "id": "c18-b-pool-ladders",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Pool ladders",
+      "image": null
+    },
+    {
+      "id": "c18-b-pool-lighting",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Pool lighting",
+      "image": null
+    },
+    {
+      "id": "c18-b-outdoor-showers",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Outdoor showers",
+      "image": null
+    },
+    {
+      "id": "c18-b-jacuzzi-systems",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Jacuzzi systems",
+      "image": null
+    },
+    {
+      "id": "c18-b-water-features",
+      "division": "18",
+      "category": "Swimming Pools and Recreation",
+      "name": "Water features",
+      "image": null
+    },
+    {
+      "id": "c18-c-garage-doors",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "Garage doors",
+      "image": null
+    },
+    {
+      "id": "c18-c-carports",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "Carports",
+      "image": null
+    },
+    {
+      "id": "c18-c-parking-barriers",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "Parking barriers",
+      "image": null
+    },
+    {
+      "id": "c18-c-bollards",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "Bollards",
+      "image": null
+    },
+    {
+      "id": "c18-c-access-gates",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "Access gates",
+      "image": null
+    },
+    {
+      "id": "c18-c-ev-charging-stations",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "EV charging stations",
+      "image": null
+    },
+    {
+      "id": "c18-c-parking-lights",
+      "division": "18",
+      "category": "Parking and Access",
+      "name": "Parking lights",
+      "image": null
+    },
+    {
+      "id": "c18-d-solar-panels",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Solar panels",
+      "image": null
+    },
+    {
+      "id": "c18-d-solar-inverters",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Solar inverters",
+      "image": null
+    },
+    {
+      "id": "c18-d-battery-storage",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Battery storage",
+      "image": null
+    },
+    {
+      "id": "c18-d-solar-water-heaters",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Solar water heaters",
+      "image": null
+    },
+    {
+      "id": "c18-d-generators",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Generators",
+      "image": null
+    },
+    {
+      "id": "c18-d-water-treatment-equipment",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Water treatment equipment",
+      "image": null
+    },
+    {
+      "id": "c18-d-rainwater-harvesting-systems",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Rainwater harvesting systems",
+      "image": null
+    },
+    {
+      "id": "c18-d-greywater-recycling-systems",
+      "division": "18",
+      "category": "Renewable Energy and Utilities",
+      "name": "Greywater recycling systems",
+      "image": null
+    },
+    {
+      "id": "c18-e-cctv-cameras",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "CCTV cameras",
+      "image": null
+    },
+    {
+      "id": "c18-e-video-doorbells",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Video doorbells",
+      "image": null
+    },
+    {
+      "id": "c18-e-intercom-systems",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Intercom systems",
+      "image": null
+    },
+    {
+      "id": "c18-e-smart-locks",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Smart locks",
+      "image": null
+    },
+    {
+      "id": "c18-e-access-control",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Access control",
+      "image": null
+    },
+    {
+      "id": "c18-e-motion-sensors",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Motion sensors",
+      "image": null
+    },
+    {
+      "id": "c18-e-smart-thermostats",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Smart thermostats",
+      "image": null
+    },
+    {
+      "id": "c18-e-building-automation-controllers",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Building automation controllers",
+      "image": null
+    },
+    {
+      "id": "c18-e-network-cabinets",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Network cabinets",
+      "image": null
+    },
+    {
+      "id": "c18-e-data-outlets",
+      "division": "18",
+      "category": "Smart Building Systems",
+      "name": "Data outlets",
+      "image": null
+    }
+  ]
+}
