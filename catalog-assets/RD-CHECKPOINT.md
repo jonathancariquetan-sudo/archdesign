@@ -1,0 +1,3 @@
+# R&D checkpoint — 2026-11-29
+Importer source blob ea8d5ce788dc2d27150b29d6a9ce91bdea29422b matched locally executed source. Node 22.16.0, Pillow 12.3.0. Run node --test catalog-assets/test-import.mjs. TAP: 1 passed, 0 failed; byte persistence, SHA-256, manifest persistence, invalid provenance, unknown ID, undersized image, duplicate ID and duplicate hash checked. Fixtures isolated; zero production assets added.
+Catalogue: 571 records, 18 divisions, 0 registered images. Blender executable not found in local PATH. Next: evaluate repository binary blob interface and original rendering route for c01-a-rectangular-lots; do not count fixtures. Catalogue UI runtime verification remains outstanding. No merge or deployment.
