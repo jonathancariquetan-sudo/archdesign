@@ -1,3 +1,7 @@
 # R&D checkpoint — 2026-11-29
 Importer source blob ea8d5ce788dc2d27150b29d6a9ce91bdea29422b matched locally executed source. Node 22.16.0, Pillow 12.3.0. Run node --test catalog-assets/test-import.mjs. TAP: 1 passed, 0 failed; byte persistence, SHA-256, manifest persistence, invalid provenance, unknown ID, undersized image, duplicate ID and duplicate hash checked. Fixtures isolated; zero production assets added.
 Catalogue: 571 records, 18 divisions, 0 registered images. Blender executable not found in local PATH. Next: evaluate repository binary blob interface and original rendering route for c01-a-rectangular-lots; do not count fixtures. Catalogue UI runtime verification remains outstanding. No merge or deployment.
+
+
+## Binary transport probe — 2026-11-29
+Created an isolated 1×1 PNG fixture via base64 create_blob; returned SHA 7157c0467f11ab6788fdf429f0ca94735ba72b77. fetch_blob failed with UnicodeDecodeError: 'utf-8' codec can't decode byte 0x89 in position 0: invalid start byte. Hypothesis: binary creation works but fetch_blob wrapper decodes as UTF-8. Next route: attach fixture on isolated test branch and retrieve via fetch_file encoding=base64; compare exact bytes, then remove test branch. No fixture attached to production manifest. Production coverage remains 0/571. No merge or deployment.
