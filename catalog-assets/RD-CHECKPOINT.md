@@ -16,3 +16,7 @@ Local Node 22.16.0 runtime: 9 tests passed, 0 failed; reject duplicate content h
 
 ## Original generation submitted — 2026-11-29
 Runway authenticated, 500 existing credits before submission. Original rectangular vacant lot preview for c01-a-rectangular-lots accepted as task 0e3b0251-6e9e-4e94-8664-aa885a795175; status pending, 498 credits remaining. No purchased credits. Next: retrieve completed task output, visually review, compress to WebP, decode and import with reviewed importer, independently retrieve binary and verify exact-ID catalogue rendering. Do not resubmit while task exists. Production coverage 0/571 until verified.
+
+
+## Transfer security checkpoint — 2026-11-29
+Runway task 0e3b0251-6e9e-4e94-8664-aa885a795175 returned kind=image. Prior direct download rejected and curl DNS failed. Attempt to create isolated runner transfer probe was blocked by safety checks; do not embed signed asset URLs in repository source or workflow logs. No workflow execution verified. Next: use an authorized binary bridge that does not persist signed URLs, or no-cost local procedural renderer; independently continue catalogue UI integration. Branch endpoint with encoded slash returned HTTP 400 invalid repository path; fetch_commit by branch succeeded. Manifest remains 0/571. No additional credits used.
