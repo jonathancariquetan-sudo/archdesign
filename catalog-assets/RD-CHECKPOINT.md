@@ -12,3 +12,7 @@ Isolated branch rd/binary-probe-20261129 commit 64810604f57f877421e6645931816435
 
 ## Coverage gate hardening — 2026-11-29
 Local Node 22.16.0 runtime: 9 tests passed, 0 failed; reject duplicate content hash, unapproved review, invalid dimensions, oversize, provenance, path and hash. Tests use isolated metadata fixtures only. Local executable probe: blender and povray absent; Python bpy, mitsuba, pyrender absent; trimesh and Chromium available. No photorealistic asset produced. Index fetch_file returned empty content; alternate REST contents fetch returned 2,116,527 characters of HTML; existing catalogue has no catalog-assets reference. Next: implement exact-ID preview integration with runtime browser test; investigate original rendering via available image generation transfer or no-cost renderer. Production coverage remains 0/571. No merge or deployment.
+
+
+## Original generation submitted — 2026-11-29
+Runway authenticated, 500 existing credits before submission. Original rectangular vacant lot preview for c01-a-rectangular-lots accepted as task 0e3b0251-6e9e-4e94-8664-aa885a795175; status pending, 498 credits remaining. No purchased credits. Next: retrieve completed task output, visually review, compress to WebP, decode and import with reviewed importer, independently retrieve binary and verify exact-ID catalogue rendering. Do not resubmit while task exists. Production coverage 0/571 until verified.
