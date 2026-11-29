@@ -5,3 +5,7 @@ Catalogue: 571 records, 18 divisions, 0 registered images. Blender executable no
 
 ## Binary transport probe — 2026-11-29
 Created an isolated 1×1 PNG fixture via base64 create_blob; returned SHA 7157c0467f11ab6788fdf429f0ca94735ba72b77. fetch_blob failed with UnicodeDecodeError: 'utf-8' codec can't decode byte 0x89 in position 0: invalid start byte. Hypothesis: binary creation works but fetch_blob wrapper decodes as UTF-8. Next route: attach fixture on isolated test branch and retrieve via fetch_file encoding=base64; compare exact bytes, then remove test branch. No fixture attached to production manifest. Production coverage remains 0/571. No merge or deployment.
+
+
+## Binary retrieval validation — 2026-11-29
+Isolated branch rd/binary-probe-20261129 commit 64810604f57f877421e664593181643538e4e0e5 contains transport-probe.png. fetch_file encoding=base64 returned 68 bytes after decoding. Python computed Git blob SHA-1 7157c0467f11ab6788fdf429f0ca94735ba72b77, matching original upload; Pillow decoded PNG (1, 1). PASS: binary upload and retrieval integrity. No branch deletion interface exposed; isolated branch retained, not merged. Next: original component rendering and visual review, then binary import and catalogue runtime display. Production count 0/571; fixture excluded.
